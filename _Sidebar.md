@@ -1,0 +1,15 @@
+**[Home](Home)**
+
+- [Getting started](getting-started)
+- [Configuration](configuration)
+- [Authentication](authentication)
+- [Documents](documents)
+- [Tags & filtering](tags-and-filtering)
+- [Inbox scanning](inbox)
+- [Cookbook](cookbook)
+- [Vocabulary](vocabulary)
+- [Workflows](workflows)
+- [Sharing & permissions](sharing-and-permissions)
+- [Admin guide](admin-guide)
+- [REST API](api)
+- [FAQ & troubleshooting](faq-troubleshooting)
